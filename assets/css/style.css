@@ -1,0 +1,808 @@
+body {
+  font-family: "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a,
+a:hover {
+  text-decoration: none;
+}
+
+#topbar {
+  background-color: #087346;
+  color: #fff;
+  height: 50px;
+  line-height: 50px;
+}
+
+.top-contact,
+.sosmed {
+  list-style: none;
+  padding: 0;
+}
+
+#topbar li {
+  display: inline-block;
+}
+
+#topbar li a {
+  color: #fff;
+  display: inline-block;
+  padding: 0 20px;
+}
+
+#topbar li a i {
+  color: #f2c808;
+  margin-right: 5px;
+}
+
+#topbar .sosmed li a {
+  padding: 0 5px;
+}
+
+#topbar .sosmed li a i {
+  color: #fff;
+}
+
+/* header */
+
+header {
+  padding: 30px 0;
+}
+
+.brand {
+  display: flex;
+}
+
+.brand img {
+  margin-right: 20px;
+}
+
+.brand .brand-name h1 {
+  font-size: 25px;
+  color: #087346;
+  text-transform: uppercase;
+}
+
+.brand .brand-name h3 {
+  font-size: 18px;
+  font-family: Raleway, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888888;
+}
+
+.pembungkus-searchbox {
+  display: flex;
+  align-items: center;
+}
+
+.searchbox {
+  width: 100%;
+}
+
+.btn.btn-utama {
+  background-color: #087346;
+  color: #f2c808;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn.btn-utama:hover {
+  background-color: #01462a;
+}
+
+/* nav menu */
+
+.navbar {
+  padding: 0;
+  border-bottom: 5px solid #f2c808;
+}
+
+.nav-link {
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: 0.25px;
+}
+
+.bg-hijau {
+  background-color: #087346 !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #fff;
+}
+
+.navbar-dark .navbar-nav .active > .nav-link,
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link.show,
+.navbar-dark .navbar-nav .show > .nav-link {
+  color: #fff;
+}
+
+.navbar .nav-item.active {
+  background-color: #f2c808;
+  color: #087346;
+}
+
+li.nav-item.active a {
+  color: #087346;
+}
+
+.nav-item a {
+  padding: 15px 20px;
+  display: inline-block;
+}
+
+/* slider hero area */
+
+#hero-area {
+  position: relative;
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 520px;
+  overflow: hidden;
+}
+
+#hero-area .slider-item,
+#hero-area .slider-item-img {
+  height: 520px;
+  width: 100%;
+}
+
+#hero-area .slider-item img,
+#hero-area .slider-item-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+#slider-hero-nav .owl-prev,
+#slider-hero-nav .owl-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  border: none;
+  color: #fff;
+  outline: none;
+  padding: 10px 25px;
+  font-size: 20px;
+  transition: background-color 0.3s;
+  background-color: #087346;
+}
+
+#slider-hero-nav .owl-prev {
+  left: 0;
+  border-radius: 0 50px 50px 0;
+}
+
+#slider-hero-nav .owl-next {
+  right: 0;
+  border-radius: 50px 0 0 50px;
+}
+
+#slider-hero-nav .owl-prev:hover,
+#slider-hero-nav .owl-next:hover {
+  cursor: pointer;
+  background-color: #f2c808;
+  color: #087346;
+}
+
+#hero-area .slider-item-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.78);
+  padding: 25px;
+  text-align: center;
+  font-family: Raleway, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 55%;
+  border-radius: 6px;
+}
+
+#hero-area .slider-item-content h2 {
+  font-size: 35px;
+  font-weight: 600;
+}
+
+#hero-area .slider-item-content p {
+  font-size: 18px;
+}
+
+/* section sambutan */
+
+#sambutan {
+  margin: 60px 0;
+}
+
+#sambutan h2 {
+  color: #087346;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+#sambutan h3 {
+  color: #087346;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+#sambutan p {
+  font-size: 14px;
+  font-family: Raleway, sans-serif;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+/* section berita */
+
+#berita {
+  min-height: 250px;
+}
+
+#berita .col-item-kanan {
+  padding: 20px 30px 20px 20px;
+}
+
+.section-item {
+  margin: 70px 0;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  min-height: 260px;
+  overflow: hidden;
+}
+
+.section-item-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.section-title {
+  margin-bottom: 90px;
+  text-align: center;
+}
+
+.section-title h2 {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #087346;
+  font-weight: 600;
+}
+
+.section-title h2:after {
+  position: absolute;
+  content: "";
+  width: 60%;
+  height: 3px;
+  background-color: #f2c808;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-item-title {
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.section-item-title h3 {
+  font-size: 18px;
+  color: #087346;
+  line-height: 25px;
+  font-weight: 600;
+  padding-right: 40px;
+}
+
+.section-item-title span {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.section-item-title span i {
+  margin-right: 5px;
+}
+
+.section-item-title span:first-of-type {
+  margin-right: 15px;
+}
+
+.section-item-body p {
+  font-size: 15px;
+  line-height: 25px;
+  color: #666;
+}
+
+/* tombol selengkapnya */
+
+section {
+  margin: 80px 0;
+}
+
+.tombol-selengkapnya {
+  text-align: center;
+}
+
+.btn.btn-more {
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #087346;
+  text-align: center;
+  display: inline-block;
+  border: 2px solid #087346;
+  border-radius: 0;
+  padding: 10px 40px;
+}
+
+/* slider tenaga pendidik */
+
+#tenaga-pendidik .owl-item {
+  padding: 20px 10px;
+}
+
+.section-item-slider {
+  height: 380px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+#tenaga-pendidik .foto-guru {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.section-item-caption {
+  position: absolute;
+  bottom: 0;
+  background-color: #fff;
+  color: #000;
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  padding: 15px 10px;
+}
+
+.section-item-caption h5 {
+  color: #087346;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.section-item-caption h6 {
+  font-size: 13px;
+  color: #f2c808;
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+#slider-tools-1 {
+  position: relative;
+  width: 100%;
+  height: 0;
+  z-index: 30;
+}
+
+#slider-tools-1 .owl-prev,
+#slider-tools-1 .owl-next {
+  position: absolute;
+  top: 190px;
+  z-index: 20;
+  background-color: #087346;
+  border: none;
+  height: 38px;
+  width: 38px;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+#slider-tools-1 .owl-prev {
+  left: -18px;
+}
+
+#slider-tools-1 .owl-next {
+  right: -18px;
+}
+
+#slider-tools-1 .owl-prev:hover,
+#slider-tools-1 .owl-next:hover {
+  background-color: #f2c808;
+  color: #087346;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.text-hijau {
+  color: #087346 !important;
+}
+
+.text-kuning {
+  color: #f2c808 !important;
+}
+
+.bg-light-alfajri {
+  background-color: #f7faf8;
+  padding: 60px 0;
+  margin: 0 !important;
+}
+
+/* Perbaikan margin section pada mobile & desktop */
+@media (max-width: 768px) {
+  section {
+    margin: 40px 0;
+  }
+  #topbar {
+    height: auto;
+    line-height: 35px;
+    text-align: center;
+  }
+  #hero-area,
+  #hero-area .owl-carousel,
+  #hero-area .owl-stage-outer,
+  #hero-area .owl-stage,
+  #hero-area .owl-item,
+  #hero-area .slider-item,
+  #hero-area .slider-item-img {
+    height: 360px !important;
+  }
+  #hero-area .slider-item-content {
+    width: 90%;
+    padding: 15px;
+  }
+  #hero-area .slider-item-content h2 {
+    font-size: 20px;
+  }
+  #hero-area .slider-item-content p {
+    font-size: 13px;
+  }
+}
+
+/* Video Card Sambutan */
+.video-card-alfajri {
+  min-height: 315px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+.play-btn-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: #f2c808;
+  color: #087346;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.play-btn-circle:hover {
+  transform: scale(1.1);
+  background-color: #fff;
+  color: #087346;
+}
+
+/* Filter Berita */
+.btn-filter {
+  border: 1.5px solid #087346;
+  color: #087346;
+  background-color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 6px 18px;
+  transition: all 0.25s;
+}
+
+.btn-filter.active,
+.btn-filter:hover {
+  background-color: #087346;
+  color: #f2c808;
+}
+
+/* Kartu Ekstrakurikuler */
+.card-alfajri {
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease;
+}
+
+.card-alfajri:hover {
+  transform: translateY(-5px);
+}
+
+.card-img-alfajri {
+  height: 210px;
+  object-fit: cover;
+}
+
+.badge-alfajri {
+  background-color: #f2c808;
+  color: #087346;
+  font-weight: 700;
+  padding: 5px 10px;
+}
+
+/* Galeri Lightbox */
+.galeri-box {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.galeri-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.galeri-box:hover img {
+  transform: scale(1.07);
+}
+
+.galeri-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 115, 70, 0.72);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  font-weight: 600;
+}
+
+.galeri-overlay i {
+  font-size: 24px;
+  color: #f2c808;
+  margin-bottom: 6px;
+}
+
+.galeri-box:hover .galeri-overlay {
+  opacity: 1;
+}
+
+/* Footer & Floating WhatsApp */
+footer#kontak {
+  background-color: #087346;
+  padding-top: 50px;
+  border-top: 5px solid #f2c808;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #e9ecef;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #f2c808;
+}
+
+.floating-wa {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 54px;
+  height: 54px;
+  background-color: #25d366;
+  color: #fff !important;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  z-index: 1050;
+  transition: transform 0.25s ease;
+}
+
+.floating-wa:hover {
+  transform: scale(1.1);
+}
+
+/* Tombol Admin */
+#topbar .sosmed li a.btn-admin-topbar {
+  background-color: #f2c808;
+  color: #087346 !important;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  line-height: 1.4;
+  border-radius: 4px;
+  margin-left: 8px;
+  transition: all 0.25s ease;
+}
+
+#topbar .sosmed li a.btn-admin-topbar i {
+  color: #087346 !important;
+  margin-right: 4px;
+}
+
+#topbar .sosmed li a.btn-admin-topbar:hover {
+  background-color: #fff;
+  color: #087346 !important;
+}
+
+/* Sosmed Khusus Footer */
+.footer-sosmed {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 18px 0 0 !important;
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-sosmed li {
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-block !important;
+}
+
+.footer-sosmed li a {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  color: #ffffff !important;
+  background-color: transparent;
+  transition: all 0.25s ease;
+}
+
+.footer-sosmed li a:hover {
+  background-color: #f2c808 !important;
+  border-color: #f2c808 !important;
+  color: #087346 !important;
+  transform: translateY(-2px);
+}
+
+.kartu-video-tiktok {
+  display: block;
+  position: relative;
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.kartu-video-tiktok:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(8, 115, 70, 0.25);
+}
+
+.kartu-video-tiktok img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.kartu-video-tiktok:hover img {
+  transform: scale(1.06);
+}
+
+/* Lapisan Hijau Transparan Seperti Kartu Sambutan */
+.kartu-video-tiktok .overlay-tiktok {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 115, 70, 0.72),
+    rgba(5, 82, 49, 0.9)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: #ffffff;
+}
+
+/* Tombol Play Bulat Kuning */
+.kartu-video-tiktok .btn-play-kuning {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: #f2c808;
+  color: #087346;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
+}
+
+.kartu-video-tiktok .btn-play-kuning i {
+  margin-left: 3px;
+}
+
+.kartu-video-tiktok:hover .btn-play-kuning {
+  transform: scale(1.12);
+}
+
+.kartu-video-tiktok h5 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.kartu-video-tiktok p {
+  font-size: 12px;
+  color: #e8f5ee;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+/* Tombol Badge Kuning di Bawah */
+.kartu-video-tiktok .badge-tiktok {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f2c808;
+  color: #087346;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.kartu-video-tiktok:hover .badge-tiktok {
+  background-color: #ffffff;
+  color: #087346;
+}

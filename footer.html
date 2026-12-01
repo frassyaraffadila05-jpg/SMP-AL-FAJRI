@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tim Pengembang Website - SMP ALFAJRI</title>
+    <link rel="icon" type="image/png" href="assets/img/logo.png" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <style>
+      /* 1. KUNCI TINGGI TOPBAR AGAR RAMPING 50PX */
+      #topbar {
+        background-color: #087346 !important;
+        color: #fff !important;
+        height: 50px !important;
+        line-height: 50px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden;
+      }
+
+      #topbar .container,
+      #topbar .row,
+      #topbar .col-md-9,
+      #topbar .col-md-3 {
+        height: 50px;
+        display: flex;
+        align-items: center;
+      }
+
+      #topbar .col-md-3 {
+        justify-content: flex-end;
+      }
+
+      #topbar ul.top-contact,
+      #topbar ul.sosmed {
+        margin: 0 !important;
+        padding: 0 !important;
+        list-style: none;
+        display: flex;
+        align-items: center;
+      }
+
+      #topbar ul.sosmed li {
+        margin-left: 14px;
+      }
+
+      #topbar ul.sosmed li a {
+        color: #fff;
+        font-size: 15px;
+        transition: color 0.2s ease;
+      }
+
+      #topbar ul.sosmed li a:hover {
+        color: #f2c808;
+      }
+
+      /* 2. BANNER HALAMAN TIM PENGEMBANG */
+      .page-banner-dev {
+        background-color: #087346;
+        color: #fff;
+        padding: 40px 0;
+        border-bottom: 4px solid #f2c808;
+      }
+
+      .page-banner-dev h1 {
+        font-size: 28px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+      }
+
+      .page-banner-dev .breadcrumb {
+        background: transparent;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+        font-size: 13px;
+      }
+
+      .page-banner-dev .breadcrumb-item a {
+        color: #f2c808;
+        text-decoration: none;
+      }
+
+      .page-banner-dev .breadcrumb-item.active,
+      .page-banner-dev .breadcrumb-item + .breadcrumb-item::before {
+        color: #fff;
+      }
+
+      /* 3. PENGEMBANG  */
+      #tim-pengembang {
+        padding: 65px 0 75px;
+        background-color: #f9fbf9;
+      }
+
+      .dev-card {
+        display: block;
+        background-color: #ffffff;
+        border: 1px solid #e2e8e4;
+        border-top: 4px solid #087346;
+        border-radius: 6px;
+        padding: 32px 24px;
+        text-align: center;
+        text-decoration: none !important;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+        transition: all 0.25s ease;
+        height: 100%;
+      }
+
+      .dev-card:hover {
+        transform: translateY(-5px);
+        border-top-color: #f2c808;
+        box-shadow: 0 10px 24px rgba(8, 115, 70, 0.14);
+      }
+
+      .dev-avatar {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 18px;
+        border-radius: 50%;
+        background-color: #eef6f2;
+        border: 3px solid #087346;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        transition: border-color 0.25s ease;
+      }
+
+      .dev-card:hover .dev-avatar {
+        border-color: #f2c808;
+      }
+
+      .dev-avatar svg {
+        width: 56px;
+        height: 56px;
+        fill: #087346;
+      }
+
+      .dev-badge {
+        display: inline-block;
+        background-color: #f2c808;
+        color: #087346;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 3px;
+        margin-bottom: 10px;
+      }
+
+      .dev-card h3 {
+        font-size: 18px;
+        font-weight: 700;
+        color: #087346;
+        margin-bottom: 6px;
+      }
+
+      .dev-card .student-id {
+        font-size: 13px;
+        font-weight: 600;
+        color: #6c757d;
+        margin-bottom: 16px;
+      }
+
+      .btn-linkedin-dev {
+        display: inline-block;
+        background-color: #087346;
+        color: #f2c808;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 7px 16px;
+        border-radius: 4px;
+        transition: all 0.2s ease;
+      }
+
+      .dev-card:hover .btn-linkedin-dev {
+        background-color: #055231;
+        color: #ffffff;
+      }
+
+      /* 4. SOSMED KHUSUS FOOTER */
+      .footer-sosmed {
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 18px 0 0 !important;
+        display: flex !important;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .footer-sosmed li {
+        margin: 0 !important;
+        padding: 0 !important;
+        display: inline-block !important;
+      }
+
+      .footer-sosmed li a {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 1.5px solid rgba(255, 255, 255, 0.45);
+        color: #ffffff !important;
+        transition: all 0.25s ease;
+      }
+
+      .footer-sosmed li a:hover {
+        background-color: #f2c808 !important;
+        border-color: #f2c808 !important;
+        color: #087346 !important;
+        transform: translateY(-2px);
+      }
+
+      /* 5. CSS FOOTER  */
+      footer#kontak {
+        background-color: #087346 !important;
+        color: #ffffff !important;
+        padding: 60px 0 0 !important;
+        margin: 0 !important;
+        border-top: 4px solid #f2c808;
+      }
+
+      footer#kontak .footer-col .brand {
+        display: flex;
+        align-items: center;
+        margin-bottom: 18px;
+      }
+
+      footer#kontak .footer-col .brand img {
+        width: 55px;
+        height: 55px;
+        object-fit: contain;
+        margin-right: 14px;
+      }
+
+      footer#kontak .footer-col .brand h1 {
+        font-size: 22px;
+        font-weight: 700;
+        color: #ffffff !important;
+        margin: 0;
+        text-transform: uppercase;
+      }
+
+      footer#kontak .footer-col p.tentang {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #e8f5ee !important;
+        margin-bottom: 18px;
+      }
+
+      footer#kontak .footer-col h2 {
+        font-size: 18px;
+        font-weight: 700;
+        color: #f2c808 !important;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+      }
+
+      footer#kontak .footer-col ul.footer-nav {
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      footer#kontak .footer-col ul.footer-nav li {
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      footer#kontak .footer-col ul.footer-nav li a {
+        color: #ffffff !important;
+        text-decoration: none !important;
+        transition: all 0.2s ease;
+      }
+
+      footer#kontak .footer-col ul.footer-nav li a:hover {
+        color: #f2c808 !important;
+        padding-left: 5px;
+      }
+
+      footer#kontak .footer-copyright {
+        background-color: #087346 !important;
+        padding: 18px 0 !important;
+        margin-top: 30px !important;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+      }
+
+      footer#kontak .footer-copyright h6 {
+        margin: 0 !important;
+        font-size: 13px;
+        color: #ffffff !important;
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <!-- 1. TOPBAR -->
+    <section id="topbar">
+      <div class="container">
+        <div class="row w-100">
+          <div class="col-md-9">
+            <ul class="top-contact">
+              <li>
+                <a href="tel:089633361992"
+                  ><i class="fas fa-phone"></i> 0896-3336-1992</a
+                >
+              </li>
+              <li>
+                <a href="mailto:smpalfajri@sch.id"
+                  ><i class="fas fa-envelope"></i> smpalfajri@sch.id</a
+                >
+              </li>
+              <li>
+                <a href="index.html#hero-area"
+                  ><i class="fas fa-bullhorn"></i> PPDB 2027-2028</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <ul class="sosmed">
+              <li>
+                <a
+                  href="https://www.instagram.com/smp_alfajri/?utm_source=ig_web_button_share_sheet"
+                  target="_blank"
+                  title="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/@alfajri_yra1421?si=hYWe39XLDmEMPKuJ"
+                  target="_blank"
+                  title="YouTube"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@smp.alfajri.cidokom?is_from_webapp=1&sender_device=pc"
+                  target="_blank"
+                  title="TikTok"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HEADER -->
+    <header>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <div class="brand">
+              <img src="assets/img/logo.png" alt="Logo SMP ALFAJRI" />
+              <div class="brand-name">
+                <h1>SMP ALFAJRI</h1>
+                <h3>YAYASAN ROHANI ASIKAH SMP AL-FAJRI</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 text-right d-none d-md-block">
+            <a href="index.html" class="btn btn-utama">
+              <i class="fas fa-arrow-left mr-1"></i> KEMBALI KE BERANDA
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. NAVBAR MENU LENGKAP -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-hijau sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#my-nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="my-nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">BERANDA</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navProfilDev"
+                role="button"
+                data-toggle="dropdown"
+              >
+                PROFIL
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navProfilDev">
+                <a class="dropdown-item" href="index.html#profil"
+                  >Sejarah &amp; Visi Misi</a
+                >
+                <a class="dropdown-item" href="osis.html"
+                  >Struktur Organisasi OSIS</a
+                >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#ekstrakurikuler"
+                >EKSTRAKURIKULER</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#kegiatan">KEGIATAN</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#berita">BERITA</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#galeri">GALERI</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 4. BANNER JUDUL HALAMAN -->
+    <div class="page-banner-dev text-center">
+      <div class="container">
+        <h1>Dibalik Website SMP ALFAJRI</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+            <li class="breadcrumb-item active" aria-current="page">
+              Tim Pengembang
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- 5. KONTEN UTAMA TIM PENGEMBANG -->
+    <section id="tim-pengembang">
+      <div class="container">
+        <div class="section-title mb-5">
+          <h2>Profil Pengembang Website</h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <!-- Kartu Pengembang 1 -->
+          <div class="col-md-5 col-lg-4 mb-4">
+            <a
+              href="https://www.linkedin.com/in/muhamad-frasya-raffadila-155660430"
+              target="_blank"
+              class="dev-card"
+            >
+              <div class="dev-avatar">
+                <img
+                  src="assets/img/frassya.jpeg"
+                  class="w-100 h-100"
+                  style="object-fit: cover"
+                />
+              </div>
+              <span class="dev-badge">Web Developer</span>
+              <h3>Muhamad Frasya Raffadila</h3>
+              <p class="student-id">SMP AL-FAJRI | AKT 17</p>
+              <span class="btn-linkedin-dev">
+                <i class="fab fa-linkedin mr-1"></i> Lihat Profil LinkedIn
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FOOTER SERAGAM DENGAN INDEX.HTML & OSIS.HTML -->
+    <footer id="kontak">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 mb-4">
+            <div class="footer-col">
+              <div class="brand">
+                <img
+                  src="assets/img/logo.png"
+                  alt="Logo SMP ALFAJRI"
+                  onerror="this.src = 'assets/img/logosmpa1.png'"
+                />
+                <div>
+                  <h1 class="mb-0">SMP ALFAJRI</h1>
+                  <small style="color: #f2c808; font-weight: 600"
+                    >Yayasan Rohani Asikah</small
+                  >
+                </div>
+              </div>
+              <p class="tentang">
+                Mencetak generasi berakhlak mulia, berkarakter Qur'ani,
+                disiplin, dan adaptif terhadap perkembangan teknologi.
+              </p>
+              <ul
+                class="list-unstyled mb-3"
+                style="font-size: 14px; color: #e8f5ee"
+              >
+                <li class="mb-2">
+                  <a
+                    href="https://maps.app.goo.gl/uAs3dicaueBzTtnL8"
+                    target="_blank"
+                    class="text-white"
+                    style="text-decoration: none"
+                  >
+                    <i class="fas fa-map-marker-alt text-kuning mr-2"></i>
+                    <span style="border-bottom: 1px dashed #f2c808"
+                      >Cidokom / Cisarua, Kabupaten Bogor, Jawa Barat</span
+                    >
+                  </a>
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-phone text-kuning mr-2"></i> 0896-3336-1992
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-envelope text-kuning mr-2"></i>
+                  smpalfajri@sch.id
+                </li>
+              </ul>
+              <ul class="footer-sosmed">
+                <li>
+                  <a
+                    href="https://www.instagram.com/smp_alfajri/?utm_source=ig_web_button_share_sheet"
+                    target="_blank"
+                    title="Instagram"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 448 512"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://youtube.com/@alfajri_yra1421?si=hYWe39XLDmEMPKuJ"
+                    target="_blank"
+                    title="YouTube"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 576 512"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.tiktok.com/@smp.alfajri.cidokom?is_from_webapp=1&sender_device=pc"
+                    target="_blank"
+                    title="TikTok"
+                  >
+                    <svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 448 512"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <div class="footer-col">
+              <h2>Tautan Cepat</h2>
+              <ul class="footer-nav">
+                <li><a href="index.html#profil">Visi &amp; Misi Sekolah</a></li>
+                <li><a href="osis.html">Struktur Organisasi OSIS</a></li>
+                <li><a href="index.html#program">Program Unggulan</a></li>
+                <li><a href="index.html#tatatertib">Tata Tertib Siswa</a></li>
+                <li><a href="index.html#hero-area">Info PPDB 2027/2028</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="footer-col">
+              <h2>Tanya Admin Sekolah</h2>
+              <form onsubmit="kirimWaAdminDev(event)">
+                <div class="form-group mb-2">
+                  <input
+                    type="text"
+                    id="waNamaDev"
+                    class="form-control form-control-sm"
+                    placeholder="Nama Orang Tua / Siswa"
+                    required
+                  />
+                </div>
+                <div class="form-group mb-2">
+                  <textarea
+                    id="waPesanDev"
+                    class="form-control form-control-sm"
+                    rows="2"
+                    placeholder="Tulis pertanyaan seputar sekolah atau PPDB..."
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-block font-weight-bold btn-sm"
+                  style="
+                    background-color: #f2c808;
+                    color: #087346;
+                    padding: 8px 12px;
+                  "
+                >
+                  <i class="fab fa-whatsapp mr-1"></i> Kirim Pesan via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <div class="container text-center">
+          <h6>
+            &copy; 2026 SMP ALFAJRI - Yayasan Rohani Asikah. Hak Cipta
+            Dilindungi.
+          </h6>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/6289633361992?text=Assalamu'alaikum%20Admin%20SMP%20ALFAJRI,%20saya%20ingin%20informasi%20PPDB."
+      target="_blank"
+      class="floating-wa"
+      title="Hubungi Admin via WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function kirimWaAdminDev(e) {
+        e.preventDefault();
+        const nama = document.getElementById("waNamaDev").value.trim();
+        const pesan = document.getElementById("waPesanDev").value.trim();
+        const nomorAdmin = "6289633361992";
+        const teks = `Assalamu'alaikum Admin SMP ALFAJRI,%0ASaya *${nama}*.%0A%0A${encodeURIComponent(pesan)}`;
+        window.open(`https://wa.me/${nomorAdmin}?text=${teks}`, "_blank");
+      }
+    </script>
+  </body>
+</html>

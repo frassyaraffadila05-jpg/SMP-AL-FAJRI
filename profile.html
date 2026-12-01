@@ -1,0 +1,1784 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Profil Lengkap SMP ALFAJRI - Yayasan Rohani Asikah, Cidokom, Cisarua, Kabupaten Bogor. Sejarah, Visi Misi, Program Unggulan, dan Fasilitas Sekolah."
+    />
+    <title>Profil Sekolah - SMP ALFAJRI</title>
+    <link rel="icon" type="image/png" href="assets/img/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+      integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family:
+          "Montserrat", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      a,
+      a:hover {
+        text-decoration: none;
+      }
+
+      #topbar {
+        background-color: #087346;
+        color: #fff;
+        height: 50px;
+        line-height: 50px;
+      }
+
+      .top-contact,
+      .sosmed {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      #topbar li {
+        display: inline-block;
+      }
+
+      #topbar li a {
+        color: #fff;
+        display: inline-block;
+        padding: 0 20px;
+      }
+
+      #topbar li a i {
+        color: #f2c808;
+        margin-right: 5px;
+      }
+
+      #topbar .sosmed li a {
+        padding: 0 5px;
+      }
+
+      #topbar .sosmed li a i {
+        color: #fff;
+      }
+
+      /* header */
+      header {
+        padding: 30px 0;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+      }
+
+      .brand img,
+      .brand svg {
+        margin-right: 20px;
+        flex-shrink: 0;
+      }
+
+      .brand .brand-name h1 {
+        font-size: 25px;
+        color: #087346;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+
+      .brand .brand-name h3 {
+        font-size: 18px;
+        font-family: Raleway, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #888888;
+        margin-bottom: 0;
+      }
+
+      .pembungkus-searchbox {
+        display: flex;
+        align-items: center;
+      }
+
+      .searchbox {
+        width: 100%;
+      }
+
+      .btn.btn-utama {
+        background-color: #087346;
+        color: #f2c808;
+        text-transform: uppercase;
+        font-weight: 600;
+        transition: background-color 0.3s;
+      }
+
+      .btn.btn-utama:hover {
+        background-color: #01462a;
+        color: #f2c808;
+      }
+
+      /* nav menu */
+      .navbar {
+        padding: 0;
+        border-bottom: 5px solid #f2c808;
+      }
+
+      .nav-link {
+        font-size: 14px;
+        text-transform: uppercase;
+        font-weight: 400;
+        letter-spacing: 0.25px;
+      }
+
+      .bg-hijau {
+        background-color: #087346 !important;
+      }
+
+      .navbar-dark .navbar-nav .nav-link {
+        color: #fff;
+      }
+
+      .navbar-dark .navbar-nav .active > .nav-link,
+      .navbar-dark .navbar-nav .nav-link.active,
+      .navbar-dark .navbar-nav .nav-link.show,
+      .navbar-dark .navbar-nav .show > .nav-link {
+        color: #087346 !important;
+        font-weight: 600;
+      }
+
+      .navbar .nav-item.active {
+        background-color: #f2c808;
+        color: #087346;
+      }
+
+      li.nav-item.active a {
+        color: #087346 !important;
+      }
+
+      .nav-item a {
+        padding: 15px 20px;
+        display: inline-block;
+      }
+
+      .dropdown-menu {
+        border-top: 3px solid #f2c808;
+        border-radius: 0 0 6px 6px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      }
+
+      .dropdown-item {
+        font-size: 14px;
+        padding: 9px 18px;
+        color: #212529;
+      }
+
+      .dropdown-item:hover,
+      .dropdown-item:focus {
+        background-color: #eef6f2;
+        color: #087346;
+        font-weight: 600;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .text-hijau {
+        color: #087346 !important;
+      }
+
+      .text-kuning {
+        color: #f2c808 !important;
+      }
+
+      @media (max-width: 768px) {
+        #topbar {
+          height: auto;
+          line-height: 35px;
+          text-align: center;
+        }
+        #topbar li a {
+          padding: 0 10px;
+          font-size: 13px;
+        }
+        .pembungkus-searchbox {
+          margin-top: 18px;
+        }
+      }
+
+      /* Footer & Floating WhatsApp */
+      footer#kontak {
+        background-color: #087346;
+        padding-top: 50px;
+        border-top: 5px solid #f2c808;
+      }
+
+      .footer-links li {
+        margin-bottom: 8px;
+      }
+
+      .footer-links a {
+        color: #e9ecef;
+        font-size: 14px;
+        transition: color 0.2s;
+      }
+
+      .footer-links a:hover {
+        color: #f2c808;
+      }
+
+      .footer-sosmed {
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 18px 0 0 !important;
+        display: flex !important;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .footer-sosmed li {
+        margin: 0 !important;
+        padding: 0 !important;
+        display: inline-block !important;
+      }
+
+      .footer-sosmed li a {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        border: 1.5px solid rgba(255, 255, 255, 0.45);
+        color: #ffffff !important;
+        background-color: transparent;
+        transition: all 0.25s ease;
+      }
+
+      .footer-sosmed li a:hover {
+        background-color: #f2c808 !important;
+        border-color: #f2c808 !important;
+        color: #087346 !important;
+        transform: translateY(-2px);
+      }
+
+      .floating-wa {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        width: 54px;
+        height: 54px;
+        background-color: #25d366;
+        color: #fff !important;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+        z-index: 1050;
+        transition: transform 0.25s ease;
+      }
+
+      .floating-wa:hover {
+        transform: scale(1.1);
+      }
+    </style>
+
+    <!-- CSS Internal -->
+    <style>
+      .page-banner-profil {
+        background-color: #087346;
+        color: #fff;
+        padding: 45px 0;
+        border-bottom: 4px solid #f2c808;
+      }
+      .page-banner-profil h1 {
+        font-size: 28px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+      }
+      .page-banner-profil .breadcrumb {
+        background: transparent;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+        font-size: 13px;
+      }
+      .page-banner-profil .breadcrumb-item a {
+        color: #f2c808;
+      }
+      .page-banner-profil .breadcrumb-item.active,
+      .page-banner-profil .breadcrumb-item + .breadcrumb-item::before {
+        color: #fff;
+      }
+      .card-profil {
+        background: #fff;
+        border: 1px solid #e2e8e4;
+        border-top: 4px solid #087346;
+        border-radius: 6px;
+        padding: 28px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+        height: 100%;
+      }
+      .badge-profil {
+        background-color: #087346;
+        color: #f2c808;
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .visi-box {
+        background-color: #eef6f2;
+        border-left: 5px solid #f2c808;
+        padding: 20px;
+        border-radius: 4px;
+        font-style: italic;
+        color: #087346;
+        font-weight: 600;
+      }
+      .tabel-identitas th {
+        width: 38%;
+        background-color: #f9fbf9;
+        color: #087346;
+      }
+      .search-highlight {
+        background-color: #f2c808;
+        color: #087346;
+        padding: 0 3px;
+        border-radius: 2px;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <!-- Topbar -->
+    <div id="topbar">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-10">
+            <ul class="top-contact">
+              <li>
+                <a
+                  href="https://wa.me/6289633361992?text=Assalamu'alaikum%20Admin%20SMP%20ALFAJRI,%20saya%20ingin%20bertanya%20informasi%20sekolah."
+                  target="_blank"
+                  ><i class="fas fa-phone"></i> 0896-3336-1992</a
+                >
+              </li>
+              <li>
+                <a href="mailto:smpalfajri@sch.id"
+                  ><i class="fas fa-envelope"></i> smpalfajri@sch.id</a
+                >
+              </li>
+              <li>
+                <a href="#" data-toggle="modal" data-target="#modalPPDB"
+                  ><i class="fas fa-bullhorn"></i> PPDB 2027-2028</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2 text-md-right">
+            <ul class="sosmed">
+              <li>
+                <a
+                  href="https://www.instagram.com/smp_alfajri/?utm_source=ig_web_button_share_sheet"
+                  target="_blank"
+                  title="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://youtube.com/@alfajri_yra1421?si=hYWe39XLDmEMPKuJ"
+                  target="_blank"
+                  title="YouTube"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@smp.alfajri.cidokom?is_from_webapp=1&sender_device=pc"
+                  target="_blank"
+                  title="TikTok"
+                  ><i class="fa-brands fa-tiktok"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="brand">
+              <img
+                src="assets/img/logo.png"
+                alt="Logo SMP ALFAJRI"
+                width="68"
+                height="68"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2268%22%20height%3D%2268%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%20fill%3D%22%23087346%22%20stroke%3D%22%23f2c808%22%20stroke-width%3D%224%22%2F%3E%3Cpolygon%20points%3D%2250%2C16%2080%2C34%2080%2C68%2050%2C84%2020%2C68%2020%2C34%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M34%2055%20L50%2047%20L66%2055%20L66%2064%20L50%2056%20L34%2064%20Z%22%20fill%3D%22%23f2c808%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fsvg%3E';
+                "
+              />
+              <div class="brand-name">
+                <h1>SMP ALFAJRI</h1>
+                <h3>Yayasan Rohani Asikah SMP AL-Fajri</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 pembungkus-searchbox">
+            <div class="searchbox">
+              <form id="form-pencarian" onsubmit="return false;">
+                <div class="input-group">
+                  <input
+                    class="form-control"
+                    type="text"
+                    id="input-cari"
+                    name="cari"
+                    placeholder="Cari berita, ekskul, PPDB..."
+                    aria-label="Kolom Cari"
+                    aria-describedby="tombol-cari"
+                  />
+                  <div class="input-group-append">
+                    <button
+                      class="btn btn-utama"
+                      type="button"
+                      id="tombol-cari"
+                    >
+                      Cari
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-hijau sticky-top">
+      <div class="container">
+        <button
+          class="navbar-toggler my-2"
+          type="button"
+          data-target="#my-nav"
+          data-toggle="collapse"
+          aria-controls="my-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="my-nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item dropdown active">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Profil <span class="sr-only">(current)</span></a
+              >
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <a class="dropdown-item" href="#sejarah-identitas"
+                  >Profil Lengkap Sekolah</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="sejarah"
+                  >Sejarah</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="visimisi"
+                  >Visi &amp; Misi</a
+                >
+                <a class="dropdown-item" href="osis.html"
+                  >Struktur Organisasi Siswa</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="program"
+                  >Program Sekolah</a
+                >
+              </div>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown2"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Tata Tertib Sekolah</a
+              >
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="aturan"
+                  >Aturan Sekolah</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="pembinaan"
+                  >Solusi Edukatif &amp; Pembinaan</a
+                >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#program-unggulan">Ekstrakurikuler</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#kegiatan">Kegiatan</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown3"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Berita</a
+              >
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                <a class="dropdown-item" href="index.html#berita"
+                  >Berita Sekolah</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="pengumuman"
+                  >Pengumuman</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="agenda"
+                  >Agenda</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="kalender"
+                  >Kalender Akademik</a
+                >
+              </div>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown4"
+                role="button"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+                >Galeri</a
+              >
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown4">
+                <a class="dropdown-item" href="index.html#galeri"
+                  >Galeri Foto</a
+                >
+                <a
+                  class="dropdown-item open-info-modal"
+                  href="#"
+                  data-topic="video"
+                  >Galeri Video</a
+                >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kontak">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Banner Halaman -->
+    <section class="page-banner-profil text-center">
+      <div class="container">
+        <h1>Profil Lengkap Sekolah</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+            <li class="breadcrumb-item active" aria-current="page">
+              Profil Sekolah
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Konten Utama Profil -->
+    <main id="konten-profil" class="py-5" style="background-color: #f9fbf9">
+      <div class="container">
+        <!-- 1. Sambutan & Sejarah -->
+        <div id="sejarah-identitas" class="row mb-5">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="card-profil">
+              <span class="badge badge-profil mb-3"
+                >Sejarah &amp; Identitas</span
+              >
+              <h3 class="font-weight-bold text-hijau mb-3">
+                Tentang SMP ALFAJRI
+              </h3>
+              <p class="text-muted">
+                <strong>SMP ALFAJRI</strong> didirikan di bawah naungan
+                <strong>Yayasan Rohani Asikah</strong> di Cidokom, Cisarua,
+                Kabupaten Bogor, Jawa Barat. Sekolah ini hadir untuk memperluas
+                akses pendidikan menengah pertama yang memadukan penguatan
+                akhlakul karimah, pembinaan literasi Al-Qur'an, serta penguasaan
+                teknologi digital.
+              </p>
+              <p class="text-muted mb-4">
+                Dalam proses pembelajarannya, SMP ALFAJRI terus berinovasi
+                mengikuti kurikulum nasional melalui penerapan asesmen berbasis
+                digital dan program pembinaan tahfidz Juz 30 bagi seluruh
+                peserta didik.
+              </p>
+              <img
+                src="assets/img/galeri1.jpg"
+                alt="Gedung SMP ALFAJRI"
+                class="img-fluid rounded shadow-sm w-100"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'https://placehold.co/800x450/087346/f2c808?text=Gedung+%26+Lingkungan+Belajar+SMP+ALFAJRI';
+                "
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card-profil">
+              <span class="badge badge-profil mb-3">Data Pokok Sekolah</span>
+              <h3 class="font-weight-bold text-hijau mb-3">
+                Identitas &amp; Kepemimpinan
+              </h3>
+              <div class="d-flex align-items-center mb-4 p-3 bg-light rounded">
+                <img
+                  src="assets/img/foto-guru-1.jpeg"
+                  alt="Alan Hamdani, S.Pd., Gr."
+                  class="rounded-circle mr-3"
+                  style="
+                    width: 72px;
+                    height: 72px;
+                    object-fit: cover;
+                    border: 3px solid #087346;
+                  "
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/150x150/087346/f2c808?text=AH';
+                  "
+                />
+                <div>
+                  <h5 class="mb-0 font-weight-bold text-hijau">
+                    Alan Hamdani, S.Pd., Gr.
+                  </h5>
+                  <small class="text-muted">Kepala Pengelola SMP ALFAJRI</small>
+                </div>
+              </div>
+              <table class="table table-bordered table-sm tabel-identitas mb-0">
+                <tbody>
+                  <tr>
+                    <th>Nama Sekolah</th>
+                    <td>SMP ALFAJRI</td>
+                  </tr>
+                  <tr>
+                    <th>Naungan Yayasan</th>
+                    <td>Yayasan Rohani Asikah</td>
+                  </tr>
+                  <tr>
+                    <th>Alamat</th>
+                    <td>
+                      <a
+                        href="#"
+                        data-toggle="modal"
+                        data-target="#modalLokasiSekolah"
+                        class="text-hijau font-weight-bold"
+                        title="Klik untuk melihat peta lokasi"
+                      >
+                        Cidokom, Kec. Cisarua, Kab. Bogor, Jawa Barat
+                        <i class="fas fa-map-marker-alt ml-1"></i>
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>Jenjang Pendidikan</th>
+                    <td>Sekolah Menengah Pertama (Kelas VII – IX)</td>
+                  </tr>
+                  <tr>
+                    <th>Program Karakter</th>
+                    <td>Tahfidz Juz 30 &amp; Pembiasaan Ibadah Harian</td>
+                  </tr>
+                  <tr>
+                    <th>Sistem Evaluasi</th>
+                    <td>Asesmen Sumatif Berbasis Digital</td>
+                  </tr>
+                  <tr>
+                    <th>Kontak Resmi</th>
+                    <td>0851-7171-7426 / smpalfajri@sch.id</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Visi & Misi -->
+        <div id="visi-misi" class="row mb-5">
+          <div class="col-12">
+            <div class="card-profil">
+              <span class="badge badge-profil mb-3">Arah Pendidikan</span>
+              <h3 class="font-weight-bold text-hijau mb-3">
+                Visi &amp; Misi SMP ALFAJRI
+              </h3>
+              <h5 class="font-weight-bold text-dark mt-2">Visi Sekolah</h5>
+              <div class="visi-box mb-4">
+                "Terwujudnya Peserta Didik yang Berakhlak Mulia, Berkarakter
+                Qur'ani, Unggul dalam Prestasi, Disiplin, dan Adaptif terhadap
+                Teknologi."
+              </div>
+              <h5 class="font-weight-bold text-dark">Misi Sekolah</h5>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <div class="p-3 bg-light rounded h-100">
+                    <strong class="text-hijau"
+                      ><i class="fas fa-mosque mr-2"></i>1. Pembinaan Iman &amp;
+                      Taqwa</strong
+                    >
+                    <p class="small text-muted mb-0 mt-1">
+                      Menanamkan nilai keimanan, ketakwaan, serta pembiasaan
+                      shalat berjamaah, tadarus, dan hafalan Juz 30.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <div class="p-3 bg-light rounded h-100">
+                    <strong class="text-hijau"
+                      ><i class="fas fa-laptop-code mr-2"></i>2. Literasi
+                      Digital &amp; Akademik</strong
+                    >
+                    <p class="small text-muted mb-0 mt-1">
+                      Menyelenggarakan pembelajaran aktif, kreatif, dan ujian
+                      berbasis teknologi digital.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3 mb-md-0">
+                  <div class="p-3 bg-light rounded h-100">
+                    <strong class="text-hijau"
+                      ><i class="fas fa-trophy mr-2"></i>3. Pengembangan Bakat
+                      &amp; Minat</strong
+                    >
+                    <p class="small text-muted mb-0 mt-1">
+                      Mengembangkan potensi siswa melalui OSIS serta
+                      ekstrakurikuler Futsal, Marawis, dan Panahan/Sumpitan.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 bg-light rounded h-100">
+                    <strong class="text-hijau"
+                      ><i class="fas fa-hands-helping mr-2"></i>4. Budaya
+                      Disiplin &amp; Peduli</strong
+                    >
+                    <p class="small text-muted mb-0 mt-1">
+                      Membangun karakter disiplin, sopan santun, dan kepedulian
+                      sosial di lingkungan sekolah maupun masyarakat.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Program Unggulan & Fasilitas -->
+        <div id="program-unggulan" class="row">
+          <div class="col-md-4 mb-4 mb-md-0">
+            <div class="card-profil text-center d-flex flex-column">
+              <i class="fas fa-quran fa-2x text-hijau mb-3"></i>
+              <h5 class="font-weight-bold text-hijau">Tahfidz &amp; Qur'ani</h5>
+              <p class="small text-muted mb-3 flex-grow-1">
+                Program pembiasaan tadarus harian dan target hafalan Al-Qur'an
+                Juz 30 yang diwisuda dalam acara syukuran Khatam Al-Qur'an.
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-utama open-info-modal"
+                data-topic="program"
+              >
+                Detail Program
+              </button>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4 mb-md-0">
+            <div class="card-profil text-center d-flex flex-column">
+              <i class="fas fa-tablet-alt fa-2x text-hijau mb-3"></i>
+              <h5 class="font-weight-bold text-hijau">
+                Asesmen Berbasis Digital
+              </h5>
+              <p class="small text-muted mb-3 flex-grow-1">
+                Pelaksanaan Asesmen Sumatif menggunakan perangkat digital
+                (laptop/smartphone) untuk melatih kesiapan teknologi siswa.
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-utama open-info-modal"
+                data-topic="kalender"
+              >
+                Jadwal Asesmen
+              </button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-profil text-center d-flex flex-column">
+              <i class="fas fa-bullseye fa-2x text-hijau mb-3"></i>
+              <h5 class="font-weight-bold text-hijau">
+                Ekskul Seni &amp; Olahraga
+              </h5>
+              <p class="small text-muted mb-3 flex-grow-1">
+                Pembinaan karakter dan prestasi non-akademik melalui Futsal,
+                Seni Islami Marawis, serta Panahan &amp; Sumpitan tradisional.
+              </p>
+              <button
+                type="button"
+                class="btn btn-sm btn-utama open-info-modal"
+                data-topic="ekskul"
+              >
+                Info Ekstrakurikuler
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Section Kontak & Footer -->
+    <footer id="kontak">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 mb-4">
+            <div class="d-flex align-items-center mb-3">
+              <img
+                src="assets/img/logo.png"
+                alt="Logo SMP ALFAJRI"
+                style="width: 55px; margin-right: 15px"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2255%22%20height%3D%2255%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%20fill%3D%22%23087346%22%20stroke%3D%22%23f2c808%22%20stroke-width%3D%224%22%2F%3E%3Cpolygon%20points%3D%2250%2C16%2080%2C34%2080%2C68%2050%2C84%2020%2C68%2020%2C34%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M34%2055%20L50%2047%20L66%2055%20L66%2064%20L50%2056%20L34%2064%20Z%22%20fill%3D%22%23f2c808%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fsvg%3E';
+                "
+              />
+              <div>
+                <h4 class="mb-0 text-white font-weight-bold">SMP ALFAJRI</h4>
+                <small class="text-kuning">Yayasan Rohani Asikah</small>
+              </div>
+            </div>
+            <p class="small text-light">
+              Mencetak generasi berakhlak mulia, berkarakter Qur'ani, disiplin,
+              dan adaptif terhadap perkembangan teknologi.
+            </p>
+            <ul class="list-unstyled small text-light">
+              <li class="mb-2">
+                <a
+                  href="#"
+                  data-toggle="modal"
+                  data-target="#modalLokasiSekolah"
+                  class="text-white"
+                  style="text-decoration: none"
+                  title="Klik untuk melihat peta interaktif"
+                >
+                  <i class="fas fa-map-marker-alt text-kuning mr-2"></i>
+                  <span style="border-bottom: 1px dashed #f2c808"
+                    >Cidokom / Cisarua, Kabupaten Bogor, Jawa Barat</span
+                  >
+                </a>
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-phone text-kuning mr-2"></i> 0896-3336-1992
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-envelope text-kuning mr-2"></i>
+                smpalfajri@sch.id
+              </li>
+            </ul>
+            <ul class="footer-sosmed">
+              <!-- Instagram -->
+              <li>
+                <a
+                  href="https://www.instagram.com/smp_alfajri/?utm_source=ig_web_button_share_sheet"
+                  target="_blank"
+                  title="Instagram SMP ALFAJRI"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 448 512"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <!-- YouTube -->
+              <li>
+                <a
+                  href="https://youtube.com/@alfajri_yra1421?si=hYWe39XLDmEMPKuJ"
+                  target="_blank"
+                  title="YouTube SMP ALFAJRI"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 576 512"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <!-- TikTok -->
+              <li>
+                <a
+                  href="https://www.tiktok.com/@smp.alfajri.cidokom?is_from_webapp=1&sender_device=pc"
+                  target="_blank"
+                  title="TikTok SMP ALFAJRI"
+                >
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 448 512"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolom 2: Tautan Cepat -->
+          <div class="col-md-3 mb-4">
+            <h5 class="text-kuning font-weight-bold mb-3">Tautan Cepat</h5>
+            <ul class="list-unstyled footer-links">
+              <li>
+                <a href="#" class="open-info-modal" data-topic="visimisi"
+                  >Visi &amp; Misi Sekolah</a
+                >
+              </li>
+              <li>
+                <a href="#" class="open-info-modal" data-topic="program"
+                  >Program Unggulan</a
+                >
+              </li>
+              <li>
+                <a href="#" class="open-info-modal" data-topic="aturan"
+                  >Tata Tertib Siswa</a
+                >
+              </li>
+              <li>
+                <a href="#" class="open-info-modal" data-topic="kalender"
+                  >Kalender Akademik</a
+                >
+              </li>
+              <li>
+                <a href="#" data-toggle="modal" data-target="#modalPPDB"
+                  >Info PPDB 2027/2028</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: Form Tanya Admin Sekolah -->
+          <div class="col-md-4 mb-4">
+            <h5 class="text-kuning font-weight-bold mb-3">
+              Tanya Admin Sekolah
+            </h5>
+            <form id="form-kontak-wa">
+              <div class="form-group mb-2">
+                <input
+                  type="text"
+                  id="wa-nama"
+                  class="form-control form-control-sm"
+                  placeholder="Nama Orang Tua / Siswa"
+                  required
+                />
+              </div>
+              <div class="form-group mb-2">
+                <textarea
+                  id="wa-pesan"
+                  class="form-control form-control-sm"
+                  rows="2"
+                  placeholder="Tulis pertanyaan seputar sekolah atau PPDB..."
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-warning btn-sm btn-block font-weight-bold text-dark"
+              >
+                <i class="fab fa-whatsapp mr-1"></i> Kirim Pesan via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+        <hr style="border-color: rgba(255, 255, 255, 0.15)" />
+        <div class="text-center small text-light pb-3">
+          &copy; 2026
+          <a
+            href="footer.html"
+            style="color: #ffffff !important; text-decoration: none"
+            >SMP ALFAJRI - Yayasan Rohani Asikah. Hak Cipta Dilindungi.</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/6289633361992?text=Assalamu'alaikum%20Admin%20SMP%20ALFAJRI,%20saya%20ingin%20informasi%20PPDB."
+      target="_blank"
+      class="floating-wa"
+      title="Hubungi Admin via WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- MODAL 1: Informasi Dinamis (Profil, Tata Tertib, Kalender, Pencarian) -->
+    <div
+      class="modal fade"
+      id="modalInfoDinamis"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="modalInfoTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header bg-hijau text-white">
+            <h5 class="modal-title font-weight-bold" id="modalInfoTitle">
+              Informasi SMP ALFAJRI
+            </h5>
+            <button
+              type="button"
+              class="close text-white"
+              data-dismiss="modal"
+              aria-label="Tutup"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" id="modalInfoBody"></div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-dismiss="modal"
+            >
+              Tutup
+            </button>
+            <button
+              type="button"
+              class="btn btn-utama btn-sm"
+              data-dismiss="modal"
+              data-toggle="modal"
+              data-target="#modalPPDB"
+            >
+              Daftar PPDB 2027/2028
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 2: Portal PPDB 2027/2028 & -->
+    <div
+      class="modal fade"
+      id="modalPPDB"
+      tabindex="-1"
+      role="dialog"
+      aria-labelledby="modalPPDBTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header bg-hijau text-white">
+            <h5 class="modal-title font-weight-bold" id="modalPPDBTitle">
+              <i class="fas fa-graduation-cap text-kuning mr-2"></i>PPDB SMP
+              ALFAJRI TA 2027/2028
+            </h5>
+            <button
+              type="button"
+              class="close text-white"
+              data-dismiss="modal"
+              aria-label="Tutup"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="alert alert-success">
+              <strong>Pendaftaran Gelombang 1 Telah Dibuka!</strong> Daftarkan
+              putra/putri Anda secara daring melalui formulir resmi Yayasan
+              Rohani Asikah SMP Al-Fajri.
+            </div>
+            <h6 class="font-weight-bold text-hijau">
+              Cek Kesiapan Berkas Pendaftaran (Interaktif):
+            </h6>
+            <div class="ppdb-checklist mb-3">
+              <div class="custom-control custom-checkbox mb-1">
+                <input
+                  type="checkbox"
+                  class="custom-control-input ppdb-check"
+                  id="chk1"
+                />
+                <label class="custom-control-label" for="chk1"
+                  >Fotokopi Akta Kelahiran &amp; Kartu Keluarga (KK)</label
+                >
+              </div>
+              <div class="custom-control custom-checkbox mb-1">
+                <input
+                  type="checkbox"
+                  class="custom-control-input ppdb-check"
+                  id="chk2"
+                />
+                <label class="custom-control-label" for="chk2"
+                  >Fotokopi Ijazah / Surat Keterangan Lulus (SKL) SD/MI</label
+                >
+              </div>
+              <div class="custom-control custom-checkbox mb-1">
+                <input
+                  type="checkbox"
+                  class="custom-control-input ppdb-check"
+                  id="chk3"
+                />
+                <label class="custom-control-label" for="chk3"
+                  >Pas Foto Terbaru ukuran 3x4 (4 lembar)</label
+                >
+              </div>
+              <div class="custom-control custom-checkbox mb-1">
+                <input
+                  type="checkbox"
+                  class="custom-control-input ppdb-check"
+                  id="chk4"
+                />
+                <label class="custom-control-label" for="chk4"
+                  >Fotokopi KTP Orang Tua / Wali &amp; NISN Siswa</label
+                >
+              </div>
+            </div>
+            <div class="progress mb-2" style="height: 20px">
+              <div
+                id="ppdb-progress-bar"
+                class="progress-bar bg-success font-weight-bold"
+                role="progressbar"
+                style="width: 0%"
+              >
+                0% Siap
+              </div>
+            </div>
+            <p id="ppdb-status-text" class="small text-muted mb-3">
+              Centang dokumen yang sudah Anda siapkan di atas.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <a
+              href="https://wa.me/6289633361992?text=Assalamu'alaikum%20Panitia%20PPDB%20SMP%20ALFAJRI,%20mohon%20info%20biaya%20dan%20jadwal%20PPDB%202027/2028."
+              target="_blank"
+              class="btn btn-outline-success btn-sm"
+            >
+              <i class="fab fa-whatsapp mr-1"></i> Konsultasi Panitia
+            </a>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfdzxATYj44FU3Hjy8jK9fcSxCQrpi_XHVtzqt9N4e84Zq0rA/viewform"
+              target="_blank"
+              class="btn btn-utama btn-sm"
+            >
+              <i class="fas fa-external-link-alt mr-1"></i> Isi Formulir PPDB
+              Online
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL 3: Lokasi & Peta Interaktif -->
+    <div
+      class="modal fade"
+      id="modalLokasiSekolah"
+      tabindex="-1"
+      role="dialog"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div
+          class="modal-content"
+          style="border-radius: 4px; border: none; overflow: hidden"
+        >
+          <!-- Header Modal -->
+          <div
+            class="modal-header bg-hijau text-white"
+            style="border-bottom: 4px solid #f2c808"
+          >
+            <h5
+              class="modal-title font-weight-bold text-uppercase mb-0"
+              style="font-size: 16px"
+            >
+              <i class="fas fa-map-marker-alt text-kuning mr-2"></i> Lokasi
+              &amp; Akses SMP ALFAJRI
+            </h5>
+            <button
+              type="button"
+              class="close text-white"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+
+          <!-- Body Modal -->
+          <div class="modal-body p-0">
+            <!-- Bar Info Alamat & Tombol Mode Peta -->
+            <div class="p-3 bg-light border-bottom">
+              <div class="row align-items-center">
+                <div class="col-md-7 mb-2 mb-md-0">
+                  <strong class="text-hijau d-block" style="font-size: 15px"
+                    >Yayasan Rohani Asikah &mdash; SMP AL-FAJRI</strong
+                  >
+                  <small id="teksAlamatModal" class="text-muted"
+                    >Cidokom / Cisarua, Kabupaten Bogor, Jawa Barat</small
+                  >
+                </div>
+                <div class="col-md-5 text-md-right">
+                  <div class="btn-group btn-group-sm" role="group">
+                    <button
+                      type="button"
+                      id="btnModalMapJalan"
+                      class="btn btn-utama"
+                      onclick="ubahPetaModal('m', 17)"
+                    >
+                      Peta Jalan
+                    </button>
+                    <button
+                      type="button"
+                      id="btnModalMapSatelit"
+                      class="btn btn-outline-success font-weight-bold"
+                      onclick="ubahPetaModal('k', 18)"
+                    >
+                      Satelit
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Iframe Google Maps -->
+            <div style="width: 100%; height: 350px; background-color: #eaeaea">
+              <iframe
+                id="iframePetaModal"
+                src="https://maps.google.com/maps?q=-6.6781716,106.9176206&t=m&z=17&output=embed&iwloc=near"
+                width="100%"
+                height="100%"
+                style="border: 0; display: block"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Footer Modal -->
+          <div
+            class="modal-footer bg-white d-flex flex-wrap justify-content-between align-items-center"
+          >
+            <div>
+              <button
+                type="button"
+                onclick="salinAlamatModal()"
+                class="btn btn-outline-success btn-sm font-weight-bold mr-1"
+              >
+                <i class="fas fa-copy mr-1"></i>
+                <span id="teksSalinModal">Salin Alamat</span>
+              </button>
+              <a
+                href="https://wa.me/6289633361992?text=Assalamu'alaikum%20Admin%20SMP%20ALFAJRI,%20saya%20ingin%20bertanya%20rute%20menuju%20lokasi%20sekolah."
+                target="_blank"
+                class="btn btn-sm font-weight-bold"
+                style="background-color: #f2c808; color: #087346"
+              >
+                <i class="fab fa-whatsapp mr-1"></i> Tanya Rute
+              </a>
+            </div>
+            <div class="mt-2 mt-sm-0">
+              <a
+                href="https://maps.app.goo.gl/uAs3dicaueBzTtnL8"
+                target="_blank"
+                class="btn btn-utama btn-sm"
+              >
+                <i class="fas fa-directions mr-1"></i> Buka Google Maps
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm ml-1"
+                data-dismiss="modal"
+              >
+                Tutup
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Seluruh Fungsi Interaktif -->
+    <script>
+      const dataInfoSekolah = {
+        sejarah: {
+          title: "Sejarah SMP ALFAJRI - Yayasan Rohani Asikah",
+          body: `
+            <p><strong>SMP ALFAJRI</strong> berdiri di bawah naungan <strong>Yayasan Rohani Asikah</strong> di Cidokom, Kecamatan Cisarua, Kabupaten Bogor, Jawa Barat.</p>
+            <p>Sekolah ini lahir dari semangat memperluas akses pendidikan menengah pertama yang berkualitas, terjangkau, serta berlandaskan nilai-nilai keislaman dan akhlakul karimah bagi masyarakat sekitar.</p>
+            <div class="p-3 bg-light rounded border-left border-success">
+              <strong>Tonggak Perkembangan:</strong>
+              <ul class="mb-0 mt-2 pl-3">
+                <li>Penguatan kurikulum nasional terpadu dengan pembiasaan ibadah dan Tahfidz Juz 30.</li>
+                <li>Transformasi evaluasi belajar melalui <em>Asesmen Sumatif Berbasis Digital</em>.</li>
+                <li>Pengembangan karakter kepemimpinan siswa melalui OSIS dan ekstrakurikuler unggulan.</li>
+              </ul>
+            </div>
+          `,
+        },
+        visimisi: {
+          title: "Visi & Misi SMP ALFAJRI",
+          body: `
+            <h6 class="font-weight-bold text-hijau">Visi Sekolah</h6>
+            <div class="visi-box mb-3">
+              "Terwujudnya Peserta Didik yang Berakhlak Mulia, Berkarakter Qur'ani, Unggul dalam Prestasi, Disiplin, dan Adaptif terhadap Teknologi."
+            </div>
+            <h6 class="font-weight-bold text-hijau">Misi Sekolah</h6>
+            <ol class="pl-3 mb-0">
+              <li class="mb-2">Menanamkan nilai keimanan, ketakwaan, serta pembiasaan shalat berjamaah, tadarus, dan hafalan Juz 30.</li>
+              <li class="mb-2">Menyelenggarakan pembelajaran aktif, kreatif, dan asesmen berbasis teknologi digital.</li>
+              <li class="mb-2">Mengembangkan bakat dan minat siswa melalui OSIS serta ekstrakurikuler Futsal, Marawis, dan Panahan/Sumpitan.</li>
+              <li>Membangun budaya disiplin, sopan santun, dan kepedulian sosial di lingkungan sekolah maupun masyarakat.</li>
+            </ol>
+          `,
+        },
+        program: {
+          title: "Program Unggulan SMP ALFAJRI",
+          body: `
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <div class="p-3 bg-light rounded h-100">
+                  <h6 class="font-weight-bold text-hijau"><i class="fas fa-quran mr-1"></i> Tahfidz &amp; Pembiasaan Qur'ani</h6>
+                  <p class="small text-muted mb-0">Target hafalan Al-Qur'an Juz 30 dengan bimbingan rutin setiap hari serta wisuda syukuran Khatam Al-Qur'an.</p>
+                </div>
+              </div>
+              <div class="col-md-6 mb-3">
+                <div class="p-3 bg-light rounded h-100">
+                  <h6 class="font-weight-bold text-hijau"><i class="fas fa-laptop-code mr-1"></i> Asesmen Berbasis Digital</h6>
+                  <p class="small text-muted mb-0">Pelaksanaan ujian tengah semester dan akhir semester menggunakan laptop/smartphone untuk melatih literasi digital siswa.</p>
+                </div>
+              </div>
+              <div class="col-md-6 mb-3 mb-md-0">
+                <div class="p-3 bg-light rounded h-100">
+                  <h6 class="font-weight-bold text-hijau"><i class="fas fa-users mr-1"></i> Kepemimpinan OSIS</h6>
+                  <p class="small text-muted mb-0">Melatih jiwa organisasi, tanggung jawab, dan kepanitiaan kegiatan keagamaan maupun hari besar nasional.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 bg-light rounded h-100">
+                  <h6 class="font-weight-bold text-hijau"><i class="fas fa-trophy mr-1"></i> Ekstrakurikuler Beragam</h6>
+                  <p class="small text-muted mb-0">Futsal Putra/Putri, Seni Islami Marawis, serta Olahraga Tradisional Panahan &amp; Sumpitan.</p>
+                </div>
+              </div>
+            </div>
+          `,
+        },
+        ekskul: {
+          title: "Jadwal & Info Ekstrakurikuler SMP ALFAJRI",
+          body: `
+            <table class="table table-bordered table-sm mb-0">
+              <thead class="bg-hijau text-white">
+                <tr>
+                  <th>Ekstrakurikuler</th>
+                  <th>Kategori</th>
+                  <th>Jadwal Latihan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Futsal Putra/Putri</strong></td>
+                  <td>Olahraga Permainan</td>
+                  <td>Sabtu, Pukul 08.00 – 10.00 WIB</td>
+                </tr>
+                <tr>
+                  <td><strong>Marawis</strong></td>
+                  <td>Seni &amp; Keagamaan</td>
+                  <td>Jumat, Pukul 13.30 – 15.00 WIB</td>
+                </tr>
+                <tr>
+                  <td><strong>Panahan &amp; Sumpitan</strong></td>
+                  <td>Olahraga Tradisional</td>
+                  <td>Sabtu, Pukul 10.00 – 11.30 WIB</td>
+                </tr>
+              </tbody>
+            </table>
+          `,
+        },
+        aturan: {
+          title: "Aturan & Tata Tertib Siswa SMP ALFAJRI",
+          body: `
+            <ul class="pl-3 mb-0">
+              <li class="mb-2"><strong>Kehadiran:</strong> Siswa hadir di sekolah maksimal pukul 12.45 WIB untuk mengikuti pembiasaan tadarus dan doa.</li>
+              <li class="mb-2"><strong>Seragam &amp; Kerapian:</strong> Mengenakan seragam sekolah lengkap, rapi, sopan, dan sesuai jadwal harian yang ditetapkan sekolah.</li>
+              <li class="mb-2"><strong>Ibadah Berjamaah:</strong> Wajib mengikuti shalat Ashar berjamaah di lingkungan sekolah dengan tertib.</li>
+              <li class="mb-2"><strong>Penggunaan Gadget:</strong> Ponsel/laptop hanya digunakan saat sesi pembelajaran atau Asesmen Digital atas izin guru pengampu.</li>
+              <li><strong>Adab &amp; Sopan Santun:</strong> Menjaga adab berbicara kepada guru, staf, orang tua, dan sesama teman.</li>
+            </ul>
+          `,
+        },
+        pembinaan: {
+          title: "Solusi Edukatif & Pembinaan Karakter",
+          body: `
+            <p>SMP ALFAJRI menerapkan pendekatan <strong>pembinaan edukatif dan humanis</strong> dalam menegakkan kedisiplinan peserta didik:</p>
+            <ol class="pl-3 mb-0">
+              <li class="mb-2"><strong>Pendekatan Konseling &amp; Dialog:</strong> Wali kelas dan guru BK melakukan pendampingan personal untuk memahami kendala siswa.</li>
+              <li class="mb-2"><strong>Pembinaan Positif:</strong> Tugas literasi, hafalan surat pendek, atau bakti lingkungan sebagai bentuk refleksi tanggung jawab.</li>
+              <li><strong>Sinergi Orang Tua:</strong> Komunikasi aktif antara pihak sekolah dan wali murid dalam memantau perkembangan akademik serta akhlak siswa.</li>
+            </ol>
+          `,
+        },
+        pengumuman: {
+          title: "Pengumuman Resmi Sekolah",
+          body: `
+            <div class="alert alert-warning mb-3">
+              <strong><i class="fas fa-bullhorn mr-1"></i> PPDB Tahun Ajaran 2027/2028 Dibuka!</strong><br>
+              Pendaftaran gelombang 1 sudah dapat diakses secara online maupun datang langsung ke sekretariat SMP ALFAJRI Cidokom, Cisarua.
+            </div>
+            <div class="p-3 bg-light rounded">
+              <strong class="text-hijau">Persiapan Asesmen Sumatif Digital:</strong>
+              <p class="small text-muted mb-0 mt-1">Siswa kelas VII – IX dihimbau memastikan perangkat ujian (HP/Laptop) dalam kondisi siap dan baterai penuh sebelum jadwal asesmen dimulai.</p>
+            </div>
+          `,
+        },
+        agenda: {
+          title: "Agenda Kegiatan SMP ALFAJRI",
+          body: `
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item px-0"><strong>Setiap Pagi (Senin – Jumat):</strong> Tadarus Al-Qur'an &amp; Setoran Tahfidz Juz 30</li>
+              <li class="list-group-item px-0"><strong>17 Agustus:</strong> Upacara Peringatan HUT Kemerdekaan RI &amp; Lomba Kesiswaan</li>
+              <li class="list-group-item px-0"><strong>September:</strong> Syukuran Khatam Al-Qur'an Juz 30 &amp; Asesmen Sumatif Tengah Semester Digital</li>
+              <li class="list-group-item px-0"><strong>25 November:</strong> Peringatan Hari Guru Nasional</li>
+            </ul>
+          `,
+        },
+        kalender: {
+          title: "Kalender Akademik SMP ALFAJRI",
+          body: `
+            <table class="table table-bordered table-sm mb-0">
+              <thead class="bg-hijau text-white">
+                <tr>
+                  <th>Bulan</th>
+                  <th>Kegiatan Akademik</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Juli</td>
+                  <td>Awal Tahun Ajaran Baru &amp; MPLS Siswa Baru</td>
+                </tr>
+                <tr>
+                  <td>September – Oktober</td>
+                  <td>Asesmen Sumatif Tengah Semester (Ganjil) Berbasis Digital</td>
+                </tr>
+                <tr>
+                  <td>Desember</td>
+                  <td>Asesmen Sumatif Akhir Semester Ganjil &amp; Pembagian Rapor</td>
+                </tr>
+                <tr>
+                  <td>Januari – Juni</td>
+                  <td>Pembelajaran Semester Genap, Ujian Sekolah Kelas IX &amp; Wisuda Tahfidz</td>
+                </tr>
+              </tbody>
+            </table>
+          `,
+        },
+        video: {
+          title: "Galeri Video Kegiatan SMP ALFAJRI",
+          body: `
+            <div class="text-center p-4 rounded text-white" style="background: linear-gradient(135deg, #087346, #01462a);">
+              <i class="fab fa-youtube fa-3x text-kuning mb-3"></i>
+              <h5 class="font-weight-bold">Kanal YouTube Resmi Yayasan Rohani Asikah</h5>
+              <p class="small text-light mb-3">Saksikan dokumentasi kegiatan belajar, wisuda tahfidz, marawis, dan kreasi siswa SMP AL-Fajri secara lengkap di kanal resmi kami.</p>
+              <a href="https://youtube.com/@alfajri_yra1421?si=hYWe39XLDmEMPKuJ" target="_blank" class="btn btn-warning font-weight-bold text-dark">
+                <i class="fab fa-youtube mr-1"></i> Buka YouTube @alfajri_yra1421
+              </a>
+            </div>
+          `,
+        },
+      };
+
+      // 1. Trigger Modal Informasi Dinamis (Menu Dropdown, Tautan Cepat, Tombol Detail)
+      document.querySelectorAll(".open-info-modal").forEach((el) => {
+        el.addEventListener("click", function (e) {
+          e.preventDefault();
+          const topic = this.getAttribute("data-topic");
+          const data = dataInfoSekolah[topic];
+          if (data) {
+            document.getElementById("modalInfoTitle").innerText = data.title;
+            document.getElementById("modalInfoBody").innerHTML = data.body;
+            $("#modalInfoDinamis").modal("show");
+          }
+        });
+      });
+
+      // 2. Fitur Pencarian Sekolah (#form-pencarian)
+      function jalankanPencarian() {
+        const keyword = document
+          .getElementById("input-cari")
+          .value.trim()
+          .toLowerCase();
+        const modalTitle = document.getElementById("modalInfoTitle");
+        const modalBody = document.getElementById("modalInfoBody");
+
+        if (!keyword) {
+          modalTitle.innerText = "Pencarian Informasi";
+          modalBody.innerHTML =
+            '<p class="text-muted mb-0">Silakan ketik kata kunci pencarian (contoh: <strong>tahfidz</strong>, <strong>ppdb</strong>, <strong>futsal</strong>, <strong>visi</strong>, <strong>digital</strong>).</p>';
+          $("#modalInfoDinamis").modal("show");
+          return;
+        }
+
+        const hasil = [];
+        const bagianProfil = [
+          {
+            judul: "Tentang & Sejarah SMP ALFAJRI",
+            ringkasan:
+              "SMP ALFAJRI didirikan di bawah naungan Yayasan Rohani Asikah di Cidokom, Cisarua, Kabupaten Bogor dengan penguatan akhlakul karimah, literasi Al-Qur'an, dan teknologi digital.",
+            target: "#sejarah-identitas",
+          },
+          {
+            judul: "Identitas & Kepemimpinan Sekolah",
+            ringkasan:
+              "Kepala Pengelola: Alan Hamdani, S.Pd., Gr. Jenjang SMP (Kelas VII – IX), Program Tahfidz Juz 30 & Asesmen Sumatif Berbasis Digital.",
+            target: "#sejarah-identitas",
+          },
+          {
+            judul: "Visi & Misi SMP ALFAJRI",
+            ringkasan:
+              "Terwujudnya Peserta Didik yang Berakhlak Mulia, Berkarakter Qur'ani, Unggul dalam Prestasi, Disiplin, dan Adaptif terhadap Teknologi.",
+            target: "#visi-misi",
+          },
+          {
+            judul: "Program Unggulan & Ekstrakurikuler",
+            ringkasan:
+              "Tahfidz & Qur'ani Juz 30, Asesmen Berbasis Digital, serta Ekstrakurikuler Futsal, Marawis, dan Panahan & Sumpitan.",
+            target: "#program-unggulan",
+          },
+        ];
+
+        bagianProfil.forEach((item) => {
+          if (
+            item.judul.toLowerCase().includes(keyword) ||
+            item.ringkasan.toLowerCase().includes(keyword)
+          ) {
+            hasil.push(`
+              <div class="p-3 mb-2 bg-light rounded border-left border-success">
+                <h6 class="font-weight-bold text-hijau mb-1">${item.judul}</h6>
+                <p class="small text-muted mb-2">${item.ringkasan}</p>
+                <a href="${item.target}" class="btn btn-sm btn-utama" onclick="$('#modalInfoDinamis').modal('hide')">Lihat di Halaman</a>
+              </div>
+            `);
+          }
+        });
+
+        Object.keys(dataInfoSekolah).forEach((key) => {
+          const item = dataInfoSekolah[key];
+          if (
+            item.title.toLowerCase().includes(keyword) ||
+            item.body.toLowerCase().includes(keyword)
+          ) {
+            hasil.push(`
+              <div class="p-3 mb-2 bg-light rounded border-left border-warning">
+                <h6 class="font-weight-bold text-hijau mb-1">${item.title}</h6>
+                <button type="button" class="btn btn-sm btn-outline-success font-weight-bold mt-1" onclick="bukaTopikDariCari('${key}')">Buka Detail Informasi</button>
+              </div>
+            `);
+          }
+        });
+
+        modalTitle.innerText = `Hasil Pencarian: "${keyword}"`;
+        if (hasil.length > 0) {
+          modalBody.innerHTML = hasil.join("");
+        } else {
+          modalBody.innerHTML = `<p class="text-muted mb-0">Tidak ditemukan hasil untuk kata kunci <strong>"${keyword}"</strong>. Coba kata kunci lain seperti <em>tahfidz, visi, futsal, jadwal,</em> atau <em>ppdb</em>.</p>`;
+        }
+        $("#modalInfoDinamis").modal("show");
+      }
+
+      function bukaTopikDariCari(topic) {
+        const data = dataInfoSekolah[topic];
+        if (data) {
+          document.getElementById("modalInfoTitle").innerText = data.title;
+          document.getElementById("modalInfoBody").innerHTML = data.body;
+        }
+      }
+
+      document
+        .getElementById("tombol-cari")
+        .addEventListener("click", jalankanPencarian);
+      document
+        .getElementById("input-cari")
+        .addEventListener("keypress", function (e) {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            jalankanPencarian();
+          }
+        });
+
+      const checkboxesPPDB = document.querySelectorAll(".ppdb-check");
+      checkboxesPPDB.forEach((chk) => {
+        chk.addEventListener("change", function () {
+          const total = checkboxesPPDB.length;
+          const checked = document.querySelectorAll(
+            ".ppdb-check:checked",
+          ).length;
+          const persen = Math.round((checked / total) * 100);
+          const bar = document.getElementById("ppdb-progress-bar");
+          const statusText = document.getElementById("ppdb-status-text");
+
+          bar.style.width = persen + "%";
+          bar.innerText = persen + "% Siap";
+
+          if (persen === 100) {
+            statusText.innerHTML =
+              '<span class="text-success font-weight-bold"><i class="fas fa-check-circle mr-1"></i>Seluruh berkas lengkap! Silakan klik "Isi Formulir PPDB Online".</span>';
+          } else {
+            statusText.innerText = `${checked} dari ${total} dokumen pendaftaran sudah Anda siapkan.`;
+          }
+        });
+      });
+
+      document
+        .getElementById("form-kontak-wa")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nama = document.getElementById("wa-nama").value.trim();
+          const pesan = document.getElementById("wa-pesan").value.trim();
+          const nomorAdmin = "6289633361992"; // Ganti dengan nomor WhatsApp admin sekolah (format internasional tanpa tanda +)
+          const teks = `Assalamu'alaikum Admin SMP ALFAJRI,%0ASaya *${encodeURIComponent(nama)}*.%0A%0A${encodeURIComponent(pesan)}`;
+          window.open(`https://wa.me/${nomorAdmin}?text=${teks}`, "_blank");
+        });
+
+      function ubahPetaModal(tipe, zoom) {
+        const iframe = document.getElementById("iframePetaModal");
+        const btnJalan = document.getElementById("btnModalMapJalan");
+        const btnSatelit = document.getElementById("btnModalMapSatelit");
+
+        iframe.src = `https://maps.google.com/maps?q=-6.6781716,106.9176206&t=${tipe}&z=${zoom}&output=embed&iwloc=near`;
+
+        if (tipe === "m") {
+          btnJalan.className = "btn btn-utama";
+          btnSatelit.className = "btn btn-outline-success font-weight-bold";
+        } else {
+          btnSatelit.className = "btn btn-utama";
+          btnJalan.className = "btn btn-outline-success font-weight-bold";
+        }
+      }
+
+      function salinAlamatModal() {
+        const alamat = document.getElementById("teksAlamatModal").innerText;
+        const label = document.getElementById("teksSalinModal");
+
+        const setTersalin = () => {
+          label.innerText = "Tersalin!";
+          setTimeout(() => {
+            label.innerText = "Salin Alamat";
+          }, 2000);
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(alamat)
+            .then(setTersalin)
+            .catch(() => {
+              salinFallback(alamat, setTersalin);
+            });
+        } else {
+          salinFallback(alamat, setTersalin);
+        }
+      }
+
+      function salinFallback(teks, callback) {
+        const textarea = document.createElement("textarea");
+        textarea.value = teks;
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+          callback();
+        } catch (err) {}
+        document.body.removeChild(textarea);
+      }
+    </script>
+  </body>
+</html>
